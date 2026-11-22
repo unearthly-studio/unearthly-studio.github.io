@@ -1,2 +1,2 @@
 # unearthly-studio.github.io
-Youtube Channel Lega Info
+Youtube Channel Legal Info
